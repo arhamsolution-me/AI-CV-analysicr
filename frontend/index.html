@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProTrain AI | Premium ATS & Interview Trainer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  
+<div id="app">
+    <main class="content-container">
+      <div class="view-header text-center">
+        <h1>Resume Analysis Tool</h1>
+        <p>Simple Pakistani Job Market ATS Feedback & Trends Analysis.</p>
+      </div>
+
+      <div class="upload-panel glass-panel">
+        <div id="drop-zone" class="drop-zone">
+          <i data-lucide="upload-cloud" class="upload-icon"></i>
+          <p>Drag & Drop your Resume (PDF) or <span class="highlight">Browse</span></p>
+          <input type="file" id="resume-input" accept="application/pdf" hidden />
+        </div>
+        
+        <div class="selected-file" id="selected-file" style="display:none;">
+          <span><i data-lucide="file-text"></i> <span id="file-name"></span></span>
+          <button id="remove-file" class="icon-btn-small" aria-label="Remove"><i data-lucide="x"></i></button>
+        </div>
+
+        <div class="action-buttons mt-4" style="display: flex; gap: 10px;">
+          <button id="analyze-btn" class="primary-btn w-full" disabled style="flex: 2;">
+            <i data-lucide="sparkles"></i> Analyze Resume
+          </button>
+          <button id="load-demo-btn" class="outline-btn-small" style="flex: 1; padding: 0.75rem;">
+            Load Demo CV
+          </button>
+        </div>
+      </div>
+
+      <div class="result-panel glass-panel hidden mt-4" id="result-container" style="background: #1e1e1e;">
+        <div id="resume-loading" class="loading-state hidden text-center">
+          <div class="spinner"></div>
+          <p id="loading-text">Analyzing logic and checking live market data...</p>
+        </div>
+        
+        <div id="resume-results" class="results-content markdown-body"></div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
